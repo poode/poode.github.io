@@ -4,8 +4,8 @@ import tailwind from '@astrojs/tailwind';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://poode.github.io',
-  // User site (poode.github.io) is served at the domain root, so no `base`.
+  site: 'https://abdulazeem-m0uneer.github.io',
+  // User site (abdulazeem-m0uneer.github.io) is served at the domain root, so no `base`.
   integrations: [tailwind()],
   i18n: {
     defaultLocale: 'en',

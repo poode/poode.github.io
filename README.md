@@ -4,7 +4,7 @@ A fast, modern, **fully bilingual (English / العربية, LTR + RTL)** person
 built with [Astro](https://astro.build) and Tailwind CSS. Ships almost no JavaScript,
 supports dark/light mode, and deploys to GitHub Pages.
 
-- **Live:** https://poode.github.io
+- **Live:** https://abdulazeem-m0uneer.github.io
 - **Languages:** English at `/`, Arabic at `/ar/` (Astro i18n)
 - **Stack:** Astro 5 · Tailwind CSS 3 · TypeScript
 

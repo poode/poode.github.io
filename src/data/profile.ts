@@ -54,7 +54,7 @@ export const profile = {
   avatar: 'https://avatars.githubusercontent.com/u/275428',
 
   socials: [
-    { label: 'GitHub', href: 'https://github.com/poode', icon: 'github' },
+    { label: 'GitHub', href: 'https://github.com/abdulazeem-m0uneer', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/abdelazeemmohammed', icon: 'linkedin' },
     { label: 'X', href: 'https://x.com/poode_10', icon: 'x' },
     { label: 'Email', href: 'mailto:engabdulazeem@gmail.com', icon: 'mail' },
