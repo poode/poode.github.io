@@ -24,6 +24,29 @@ export interface Project {
 export const projects: Project[] = [
   // ── AI · RAG · Local LLM ───────────────────────────────────────────────
   {
+    slug: 'senior-developer-arsenal',
+    group: 'ai',
+    status: 'production',
+    name: { en: 'Senior Developer Arsenal', ar: 'Senior Developer Arsenal — عُدّة المطوّر الخبير' },
+    summary: {
+      en: 'Open-source AI engineering toolkit: 58 agent skills, 17 specialist subagents and 13 engineering rules from one source, installable into 8 coding agents (Claude Code plugin, Codex, Cursor, Copilot, Gemini CLI and more). Built from real multi-agent delivery: guarded merges, lessons ledgers, token economy.',
+      ar: 'حزمة هندسية مفتوحة المصدر للذكاء الاصطناعي: 58 مهارة للوكلاء و17 وكيلًا متخصّصًا و13 قاعدة هندسية من مصدر واحد، قابلة للتثبيت في 8 أدوات برمجة بالوكلاء (إضافة Claude Code وCodex وCursor وCopilot وGemini CLI وغيرها). مبنية من تجربة تسليم حقيقية بوكلاء متعددين: دمج محمي، وسجل دروس، واقتصاد في الـ tokens.',
+    },
+    tags: ['Claude Code', 'Agent Skills', 'Subagents', 'MCP', 'Python', 'Bash', 'PowerShell'],
+    repo: 'https://github.com/abdulazeem-m0uneer/senior-developer-arsenal',
+  },
+  {
+    slug: 'multi-agent-delivery',
+    group: 'ai',
+    status: 'production',
+    name: { en: 'Multi-Agent Delivery System', ar: 'نظام تسليم بوكلاء متعددين' },
+    summary: {
+      en: 'The operating model I run as tech lead of a production transport platform: parallel agent sessions with fixed lanes and agent caps, a message bus between them, contract-first stories, independent review plus green CI before any merge, automatic staging releases, scheduled project-management routines, and mistakes turned into guards.',
+      ar: 'نموذج التشغيل الذي أديره كقائد تقني لمنصّة نقل إنتاجية: جلسات وكلاء متوازية بمسارات ثابتة وحدود لعدد الوكلاء، وناقل رسائل بينها، وقصص بمبدأ العقد أولًا، ومراجعة مستقلة مع نجاح CI قبل أي دمج، وإطلاقات تلقائية على بيئة الاختبار، ومهام مجدولة لإدارة المشروع، وتحويل الأخطاء إلى حُرّاس.',
+    },
+    tags: ['Claude Code', 'Multi-agent', 'GitHub Actions', 'systemd timers', 'ClickUp API', 'Kubernetes'],
+  },
+  {
     slug: 'pharos',
     group: 'ai',
     status: 'production',
